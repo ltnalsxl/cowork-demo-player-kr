@@ -1,2 +1,2 @@
 /* 자동 생성 파일. _작업/fetch_fx.py 로 다시 만든다. */
-window.COWORK_FX = {"usdkrw": 1331.27, "date": "2026-12-29", "src": "frankfurter"};
+window.COWORK_FX = {"usdkrw": 1333.4, "date": "2026-12-30", "src": "frankfurter"};
